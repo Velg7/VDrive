@@ -1,0 +1,5 @@
+{
+  "name": "V-Drive App",
+  "description": "A personal cloud storage application for uploading, viewing, searching, and managing files with AI-powered summarization for text documents.",
+  "requestFramePermissions": []
+}
