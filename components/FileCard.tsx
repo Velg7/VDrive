@@ -103,7 +103,7 @@ const FileCard: React.FC<FileCardProps> = ({ file, onView, onEdit, onDelete, onR
     : `Uploaded: ${formattedDate}`;
 
   return (
-    <div className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200 p-3 border border-gray-200">
+    <div className="bg-white rounded-lg shadow-sm hover:shadow-lg hover:scale-103 transition-all duration-200 p-3 border border-gray-200">
       <div className="flex items-center mb-3">
         <div className="flex-shrink-0 mr-2">
           {getFileIcon(file.type)}
@@ -143,6 +143,12 @@ const FileCard: React.FC<FileCardProps> = ({ file, onView, onEdit, onDelete, onR
         <Button variant="secondary" size="sm" onClick={() => onView(file)} className="text-xs px-2 py-1 bg-gray-200 hover:bg-gray-300 text-gray-800">
           View
         </Button>
+        {/* Download Button */}
+        <a href={file.base64Content} download={file.originalName} className="inline-flex">
+          <Button variant="secondary" size="sm" className="text-xs px-2 py-1 bg-gray-200 hover:bg-gray-300 text-gray-800">
+            Download
+          </Button>
+        </a>
         {!inTrashView && (
           <Button variant="secondary" size="sm" onClick={() => onEdit(file)} className="text-xs px-2 py-1 bg-gray-200 hover:bg-gray-300 text-gray-800">
             Edit

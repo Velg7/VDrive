@@ -350,7 +350,7 @@ const App: React.FC = () => {
         </aside>
 
         {/* Main Content */}
-        <div className="flex-grow p-6 bg-gray-100">
+        <div className="flex-grow p-6 bg-white">
           <FileHistory
             files={uploadedFiles}
             folders={folders}
